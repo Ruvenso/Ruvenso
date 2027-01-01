@@ -7,13 +7,13 @@
 <br>
 
 <a href="https://github.com/Ruvenso/Ruvenso/releases/latest">
-  <img src="https://img.shields.io/github/v/release/Ruvenso/Ruvenso?style=flat-square&label=release&color=6f63c7&labelColor=1b1a22" alt="Последний релиз">
+  <img src="https://img.shields.io/github/v/release/Ruvenso/Ruvenso?style=flat-square&label=release&color=F68F42&labelColor=0D0D11" alt="Последний релиз">
 </a>
-<img src="https://img.shields.io/badge/platform-Windows-6f63c7?style=flat-square&labelColor=1b1a22" alt="Windows">
-<img src="https://img.shields.io/badge/models-BYOK-6f63c7?style=flat-square&labelColor=1b1a22" alt="BYOK">
-<img src="https://img.shields.io/badge/interface-RU%20%2F%20EN-6f63c7?style=flat-square&labelColor=1b1a22" alt="RU / EN">
+<img src="https://img.shields.io/badge/platform-Windows-F68F42?style=flat-square&labelColor=0D0D11" alt="Windows">
+<img src="https://img.shields.io/badge/models-BYOK-F68F42?style=flat-square&labelColor=0D0D11" alt="BYOK">
+<img src="https://img.shields.io/badge/interface-RU%20%2F%20EN-F68F42?style=flat-square&labelColor=0D0D11" alt="RU / EN">
 <a href="https://t.me/Ruvenso">
-  <img src="https://img.shields.io/badge/Telegram-@Ruvenso-6f63c7?style=flat-square&logo=telegram&logoColor=white&labelColor=1b1a22" alt="Telegram">
+  <img src="https://img.shields.io/badge/Telegram-@Ruvenso-F68F42?style=flat-square&logo=telegram&logoColor=white&labelColor=0D0D11" alt="Telegram">
 </a>
 
 <h3>Локальный AI-воркбенч для работы над проектами и файлами</h3>
@@ -26,7 +26,7 @@
 <p>
   <a href="https://github.com/Ruvenso/Ruvenso/releases/latest"><b>Скачать для Windows</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/Ruvenso/Ruvenso/releases/tag/v0.1.2"><b>Что нового в 0.1.2</b></a>
+  <a href="https://github.com/Ruvenso/Ruvenso/releases/tag/v0.1.3"><b>Что нового в 0.1.3</b></a>
   &nbsp;·&nbsp;
   <a href="https://t.me/Ruvenso"><b>Telegram</b></a>
 </p>
@@ -36,8 +36,8 @@
 ---
 
 > [!NOTE]
-> **0.1.2 — ответ больше не обрывается на долгих размышлениях.**
-> Таймаут ожидания увеличен с **90 секунд до 10 минут**. Пока провайдер присылает данные или keep-alive, ожидание продлевается автоматически — модель может думать столько, сколько нужно.
+> **0.1.3 — новый фирменный знак Light Quill и чище раздел «Обновления».**
+> Плоское угольное перо-лента на тёплой белой плите с мандариновым ядром — новая иконка приложения, логотип в интерфейсе и всё оформление. В «Обновлениях» теперь только главное: версия, статус, что нового и кнопки действий. Включает исправление 0.1.2: таймаут ожидания ответа увеличен с **90 секунд до 10 минут**, а ожидание продлевается на keep-alive, пока модель думает.
 
 ## Что внутри
 
@@ -73,9 +73,11 @@
 
 <div align="center">
 
+<img src="assets/ruvenso-logo.png" alt="Ruvenso" width="64">
+
 [**Релизы**](https://github.com/Ruvenso/Ruvenso/releases) · [**Telegram**](https://t.me/Ruvenso) · [**Поддержка**](mailto:ruvenso.support@proton.me)
 
-<sub>Ruvenso — независимый продукт для Windows. Версия 0.1.2.</sub>
+<sub>Ruvenso — независимый продукт для Windows. Версия 0.1.3.</sub>
 
 <br>
 
