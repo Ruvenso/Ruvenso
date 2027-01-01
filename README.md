@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/ruvenso-logo.png" width="190" alt="Ruvenso logo">
+<img src="assets/ruvenso-logo-raven.png" width="190" alt="Ruvenso logo">
 
 # Ruvenso
 
